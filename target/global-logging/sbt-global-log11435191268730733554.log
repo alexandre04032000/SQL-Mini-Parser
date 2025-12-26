@@ -1,0 +1,26 @@
+[0m[[0m[0mdebug[0m] [0m[0m> Exec(console, Some(7524da7d-92ea-4630-9e57-fd1778b62ee4), Some(CommandSource(console0)))[0m
+[0m[[0m[0mdebug[0m] [0m[0mEvaluating tasks: Compile / console[0m
+[0m[[0m[0mdebug[0m] [0m[0mRunning task... Cancel: Signal, check cycles: false, forcegc: true[0m
+[0m[[0m[0minfo[0m] [0m[0mcompiling 1 Scala source to /workspaces/SQL-Mini-Parser/target/scala-3.3.1/classes ...[0m
+[0m[[0m[33mwarn[0m] [0m[0m[33m[33m-- [E029] Pattern Match Exhaustivity Warning: /workspaces/SQL-Mini-Parser/src/main/scala/Main.scala:107:41 [0m[0m[0m
+[0m[[0m[33mwarn[0m] [0m[0m[33m107 |[0m  [33mdef[0m [36mshow_Json[0m([36mj[0m: [35mJson_VALUE[0m): [35mString[0m = j [33mmatch[0m[0m
+[0m[[0m[33mwarn[0m] [0m[0m[33m[33m    |[0m                                         ^[0m[0m
+[0m[[0m[33mwarn[0m] [0m[0m[33m    |[0m                                  [33mmatch[0m may not be exhaustive.[0m
+[0m[[0m[33mwarn[0m] [0m[0m[33m    |[0m[0m
+[0m[[0m[33mwarn[0m] [0m[0m[33m    |[0m                                  It would fail on pattern case: JNULL[0m
+[0m[[0m[33mwarn[0m] [0m[0m[33m    |[0m[0m
+[0m[[0m[33mwarn[0m] [0m[0m[33m    |[0m longer explanation available when compiling with `-explain`[0m
+[0m[[0m[33mwarn[0m] [0m[0m[33m[33m-- [E029] Pattern Match Exhaustivity Warning: /workspaces/SQL-Mini-Parser/src/main/scala/Main.scala:359:34 [0m[0m[0m
+[0m[[0m[33mwarn[0m] [0m[0m[33m359 |[0m    key_parser ~ [31m":"[0m ~ value ^^ { [33mcase[0m k ~ [31m":"[0m ~ v => (k, v) }[0m
+[0m[[0m[33mwarn[0m] [0m[0m[33m[33m    |[0m                                  ^[0m[0m
+[0m[[0m[33mwarn[0m] [0m[0m[33m    |[0m                          [33mmatch[0m may not be exhaustive.[0m
+[0m[[0m[33mwarn[0m] [0m[0m[33m    |[0m[0m
+[0m[[0m[33mwarn[0m] [0m[0m[33m    |[0m                          It would fail on pattern case: ~(~(_, _), _)[0m
+[0m[[0m[33mwarn[0m] [0m[0m[33m    |[0m[0m
+[0m[[0m[33mwarn[0m] [0m[0m[33m    |[0m longer explanation available when compiling with `-explain`[0m
+[0m[[0m[33mwarn[0m] [0m[0mtwo warnings found[0m
+[0m[[0m[33mwarn[0m] [0m[0mCanceling execution...[0m
+[0m[[0m[31merror[0m] [0m[0mCancelled: console[0m
+[0m[[0m[31merror[0m] [0m[0mCancelled: console[0m
+[0m[[0m[31merror[0m] [0m[0mUse 'last' for the full log.[0m
+[0m[[0m[0mdebug[0m] [0m[0m> Exec(shell, None, None)[0m

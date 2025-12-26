@@ -1,0 +1,35 @@
+[0m[[0m[0mdebug[0m] [0m[0m[zinc] IncrementalCompile -----------[0m
+[0m[[0m[0mdebug[0m] [0m[0mIncrementalCompile.incrementalCompile[0m
+[0m[[0m[0mdebug[0m] [0m[0mprevious = Stamps for: 32 products, 1 sources, 3 libraries[0m
+[0m[[0m[0mdebug[0m] [0m[0mcurrent source = Set(${BASE}/src/main/scala/Main.scala)[0m
+[0m[[0m[0mdebug[0m] [0m[0m> initialChanges = InitialChanges(Changes(added = Set(), removed = Set(), changed = Set(${BASE}/src/main/scala/Main.scala), unmodified = ...),Set(),Set(),API Changes: Set())[0m
+[0m[[0m[0mdebug[0m] [0m[0m[0m
+[0m[[0m[0mdebug[0m] [0m[0mInitial source changes:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	removed: Set()[0m
+[0m[[0m[0mdebug[0m] [0m[0m	added: Set()[0m
+[0m[[0m[0mdebug[0m] [0m[0m	modified: Set(${BASE}/src/main/scala/Main.scala)[0m
+[0m[[0m[0mdebug[0m] [0m[0mInvalidated products: Set()[0m
+[0m[[0m[0mdebug[0m] [0m[0mExternal API changes: API Changes: Set()[0m
+[0m[[0m[0mdebug[0m] [0m[0mModified binary dependencies: Set()[0m
+[0m[[0m[0mdebug[0m] [0m[0mInitial directly invalidated classes: Set(JsonParser$.given_Show_JSTRING, JsonParser$.Json_KEY$.Key, JsonParser, JsonParser$.given_Show_JOBJECT, JsonParser$.given_Show_JNUMBER, JsonParser$.Json_VALUE$.JBOOL, JsonParser$.given_Show_JLIST, testJsonParser, JsonParser$.Json_VALUE$.JLIST, Main$package, JsonParser$.Json_KEY, JsonParser$.Show, JsonParser$.Json_VALUE, JsonParser$.given_Show_JBOOL, ScalaJdbcConnectSelect, JsonParser$.Json_VALUE$.JSTRING, JsonParser$.Json_VALUE$.JNUMBER, JsonParser$.given_Show_JNULL_type, JsonParser$.Json_VALUE$.JOBJECT)[0m
+[0m[[0m[0mdebug[0m] [0m[0mSources indirectly invalidated by:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	product: Set()[0m
+[0m[[0m[0mdebug[0m] [0m[0m	binary dep: Set()[0m
+[0m[[0m[0mdebug[0m] [0m[0m	external source: Set()[0m
+[0m[[0m[0mdebug[0m] [0m[0mall 1 sources are invalidated[0m
+[0m[[0m[0mdebug[0m] [0m[0mInitial set of included nodes: JsonParser$.given_Show_JSTRING, JsonParser$.Json_KEY$.Key, JsonParser, JsonParser$.given_Show_JOBJECT, JsonParser$.given_Show_JNUMBER, JsonParser$.Json_VALUE$.JBOOL, JsonParser$.given_Show_JLIST, testJsonParser, JsonParser$.Json_VALUE$.JLIST, Main$package, JsonParser$.Json_KEY, JsonParser$.Show, JsonParser$.Json_VALUE, JsonParser$.given_Show_JBOOL, ScalaJdbcConnectSelect, JsonParser$.Json_VALUE$.JSTRING, JsonParser$.Json_VALUE$.JNUMBER, JsonParser$.given_Show_JNULL_type, JsonParser$.Json_VALUE$.JOBJECT[0m
+[0m[[0m[0mdebug[0m] [0m[0mIncluding JsonParser$.given_Show_JBOOL by JsonParser$.Show[0m
+[0m[[0m[0mdebug[0m] [0m[0mIncluding JsonParser$.given_Show_JNULL_type by JsonParser$.Show[0m
+[0m[[0m[0mdebug[0m] [0m[0mIncluding JsonParser$.Json_VALUE$.JSTRING by JsonParser$.Json_VALUE[0m
+[0m[[0m[0mdebug[0m] [0m[0mIncluding JsonParser$.Json_VALUE$.JNUMBER by JsonParser$.Json_VALUE[0m
+[0m[[0m[0mdebug[0m] [0m[0mIncluding JsonParser$.Json_VALUE$.JOBJECT by JsonParser$.Json_VALUE[0m
+[0m[[0m[0mdebug[0m] [0m[0mRecompiling all sources: number of invalidated sources > 50.0 percent of all sources[0m
+[0m[[0m[0mdebug[0m] [0m[0mcompilation cycle 1[0m
+[0m[[0m[0minfo[0m] [0m[0mcompiling 1 Scala source to /workspaces/SQL-Mini-Parser/target/scala-3.3.1/classes ...[0m
+[0m[[0m[0mdebug[0m] [0m[0mReturning already retrieved and compiled bridge: /home/codespace/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/scala3-sbt-bridge/3.3.1/scala3-sbt-bridge-3.3.1.jar.[0m
+[0m[[0m[0mdebug[0m] [0m[0m[zinc] Running cached compiler 6c5e9f1 for Scala Compiler version 3.3.1[0m
+[0m[[0m[0mdebug[0m] [0m[0m[zinc] The Scala compiler is invoked with:[0m
+[0m[[0m[0mdebug[0m] [0m[0m	-classpath[0m
+[0m[[0m[0mdebug[0m] [0m[0m	/workspaces/SQL-Mini-Parser/target/scala-3.3.1/classes:/home/codespace/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/scala3-library_3/3.3.1/scala3-library_3-3.3.1.jar:/home/codespace/.cache/coursier/v1/https/repo1.maven.org/maven2/org/json4s/json4s-native_3/4.0.6/json4s-native_3-4.0.6.jar:/home/codespace/.cache/coursier/v1/https/repo1.maven.org/maven2/org/json4s/json4s-jackson_3/4.0.6/json4s-jackson_3-4.0.6.jar:/home/codespace/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/modules/scala-parser-combinators_3/2.3.0/scala-parser-combinators_3-2.3.0.jar:/home/codespace/.cache/coursier/v1/https/repo1.maven.org/maven2/org/scala-lang/scala-library/2.13.10/scala-library-2.13.10.jar:/home/codespace/.cache/coursier/v1/https/repo1.maven.org/maven2/org/json4s/json4s-core_3/4.0.6/json4s-core_3-4.0.6.jar:/home/codespace/.cache/coursier/v1/https/repo1.maven.org/maven2/org/json4s/json4s-native-core_3/4.0.6/json4s-native-core_3-4.0.6.jar:/home/codespace/.cache/coursier/v1/https/repo1.maven.org/maven2/org/json4s/json4s-jackson-core_3/4.0.6/json4s-jackson-core_3-4.0.6.jar:/home/codespace/.cache/coursier/v1/https/repo1.maven.org/maven2/com/mysql/mysql-connector-j/8.0.33/mysql-connector-j-8.0.33.jar:/home/codespace/.cache/coursier/v1/https/repo1.maven.org/maven2/org/json4s/json4s-ast_3/4.0.6/json4s-ast_3-4.0.6.jar:/home/codespace/.cache/coursier/v1/https/repo1.maven.org/maven2/org/json4s/json4s-scalap_3/4.0.6/json4s-scalap_3-4.0.6.jar:/home/codespace/.cache/coursier/v1/https/repo1.maven.org/maven2/com/thoughtworks/paranamer/paranamer/2.8/paranamer-2.8.jar:/home/codespace/.cache/coursier/v1/https/repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-databind/2.12.7/jackson-databind-2.12.7.jar:/home/codespace/.cache/coursier/v1/https/repo1.maven.org/maven2/com/google/protobuf/protobuf-java/3.21.9/protobuf-java-3.21.9.jar:/home/codespace/.cache/coursier/v1/https/repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-annotations/2.12.7/jackson-annotations-2.12.7.jar:/home/codespace/.cache/coursier/v1/https/repo1.maven.org/maven2/com/fasterxml/jackson/core/jackson-core/2.12.7/jackson-core-2.12.7.jar[0m
+[0m[[0m[0mdebug[0m] [0m[0mScala compilation took 9.912470775 s[0m
+[0m[[0m[0mdebug[0m] [0m[0mdone compiling[0m

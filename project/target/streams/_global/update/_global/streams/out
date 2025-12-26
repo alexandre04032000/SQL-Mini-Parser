@@ -1,0 +1,7 @@
+[0m[[0m[0mdebug[0m] [0m[0mnot up to date. inChanged = true, force = false[0m
+[0m[[0m[0mdebug[0m] [0m[0mUpdating ProjectRef(uri("file:/workspaces/SQL-Mini-Parser/project/"), "sql-mini-parser-build")...[0m
+[0m[[0m[0minfo[0m] [0m[0mUpdating sql-mini-parser-build[0m
+[0m[[0m[0minfo[0m] [0m[0mResolved sql-mini-parser-build dependencies[0m
+[0m[[0m[0minfo[0m] [0m[0mFetching artifacts of sql-mini-parser-build[0m
+[0m[[0m[0minfo[0m] [0m[0mFetched artifacts of sql-mini-parser-build[0m
+[0m[[0m[0mdebug[0m] [0m[0mDone updating ProjectRef(uri("file:/workspaces/SQL-Mini-Parser/project/"), "sql-mini-parser-build")[0m

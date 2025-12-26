@@ -1,0 +1,5 @@
+1763044861096:exit
+1764066875259:import JsonParser._
+1764066882796:import JsonParser
+1764066933660:val a = Map["P" -> List(JSTRING("teste")]
+1764066984559:console
